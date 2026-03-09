@@ -1,0 +1,12 @@
+# Core dependencies
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Additional dependencies that may have vulnerabilities for testing
+requests==2.25.1  # Known vulnerabilities in older versions
+urllib3==1.26.5   # Known vulnerabilities in older versions
+Jinja2==3.0.3     # Known vulnerabilities in older versions
+
+# Development dependencies
+flake8==6.1.0
+black==23.11.0
