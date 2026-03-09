@@ -14,7 +14,7 @@ pipeline {
                 // Clean workspace before cloning
                 cleanWs()
                 // Clone the repository
-                git branch: 'main', url: 'https://github.com/user/TP-Jenkins-Security.git'
+                git branch: 'main', url: 'https://github.com/Salma-ho/tp-jenkins-security.git'
             }
         }
         
